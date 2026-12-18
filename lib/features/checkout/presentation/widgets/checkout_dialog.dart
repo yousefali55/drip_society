@@ -302,7 +302,7 @@ class _CheckoutDialogState extends State<CheckoutDialog> {
       '',
       '${total.toStringAsFixed(0)} ${l10n.currencyEgp}',
       '',
-      '${l10n.thankYou} ❤️',
+      '${l10n.thankYou} ',
       '--------------------------------',
     ];
     return lines.join('\n');
